@@ -1,0 +1,73 @@
+{
+  "chunks": 30,
+  "retrieval": [
+    {
+      "retriever": "bm25",
+      "questions": 32,
+      "hit@1": 0.812,
+      "hit@3": 0.906,
+      "hit@5": 1.0,
+      "mrr@5": 0.874
+    },
+    {
+      "retriever": "tfidf",
+      "questions": 32,
+      "hit@1": 0.906,
+      "hit@3": 0.938,
+      "hit@5": 0.969,
+      "mrr@5": 0.924
+    },
+    {
+      "retriever": "hybrid",
+      "questions": 32,
+      "hit@1": 0.812,
+      "hit@3": 0.969,
+      "hit@5": 1.0,
+      "mrr@5": 0.886
+    }
+  ],
+  "assistant": {
+    "answerable": 32,
+    "unanswerable": 8,
+    "answer_support": 0.844,
+    "refusal_recall": 0.75,
+    "refusal_precision": 0.75,
+    "failures": [
+      {
+        "id": "q01",
+        "question": "Combien de jours ai-je pour renvoyer un article après la livraison ?",
+        "answer": "La livraison standard prend entre 2 et 5 jours ouvrés selon la ville. [livraison_fr.md#2] Après deux tentatives de livraison sans succès, le colis est retourné à l'entrepôt de Casablanca et conservé 10 jours. [livraison_fr.md#5]"
+      },
+      {
+        "id": "q09",
+        "question": "Combien de temps à l'avance faut-il poser ses congés ?",
+        "answer": "Je ne trouve pas cette information dans les documents fournis."
+      },
+      {
+        "id": "q15",
+        "question": "Quelles villes ont la livraison express ?",
+        "answer": "La livraison express est effectuée en 24 heures pour les commandes passées avant 13 h dans les villes desservies en express. [livraison_fr.md#2]"
+      },
+      {
+        "id": "q19",
+        "question": "Quel est le montant maximum pour payer à la livraison ?",
+        "answer": "La livraison express coûte 60 MAD quel que soit le montant de la commande. [livraison_fr.md#3]"
+      },
+      {
+        "id": "q24",
+        "question": "Can I plug my own USB stick into my work laptop?",
+        "answer": "I could not find this information in the provided documents."
+      },
+      {
+        "id": "u02",
+        "question": "Livrez-vous en Algérie ?",
+        "answer": "Atlas Logistique livre dans toutes les villes du Maroc. [livraison_fr.md#1] Le livreur accepte les espèces et le paiement par carte via un terminal mobile. [livraison_fr.md#4]"
+      },
+      {
+        "id": "u07",
+        "question": "Quel est le numéro de téléphone du service client ?",
+        "answer": "Le client doit envoyer une photo du défaut au service client à l'adresse sav@atlas-logistique.example. [politique_retours_fr.md#5]"
+      }
+    ]
+  }
+}

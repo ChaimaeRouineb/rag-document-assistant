@@ -1,0 +1,14 @@
+flowchart LR
+    A[Documents<br/>.md .txt .pdf .docx] --> B[Loader<br/>sections + pages]
+    B --> C[Chunker<br/>~120 words, heading kept]
+    C --> D[BM25 index<br/>keywords]
+    C --> E[TF-IDF char n-grams<br/>FR/EN morphology]
+    Q[Question FR/EN] --> F{Hybrid ranking<br/>Reciprocal Rank Fusion}
+    D --> F
+    E --> F
+    F --> G{Coverage check<br/>enough evidence?}
+    G -- no --> R[Refusal in the<br/>question's language]
+    G -- yes --> H[Answer generator<br/>extractive or Ollama LLM]
+    H --> I[Answer + citations<br/>source, section, page]
+    I --> API[(HTTP API<br/>/ask /documents /health)]
+    R --> API

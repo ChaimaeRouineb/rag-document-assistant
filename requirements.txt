@@ -1,0 +1,9 @@
+# Versions used to run the tests (Python 3.13)
+starlette==1.7.0
+uvicorn==0.54.0
+python-multipart==0.0.32
+scikit-learn==1.9.1
+numpy==2.5.3
+pypdf==6.17.0
+python-docx==1.2.0
+requests==2.34.2

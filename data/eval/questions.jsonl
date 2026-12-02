@@ -1,0 +1,40 @@
+{"id": "q01", "question": "Combien de jours ai-je pour renvoyer un article après la livraison ?", "gold_source": "politique_retours_fr.md", "gold_phrase": "14 jours"}
+{"id": "q02", "question": "Puis-je retourner une carte cadeau ?", "gold_source": "politique_retours_fr.md", "gold_phrase": "cartes cadeaux"}
+{"id": "q03", "question": "Les frais de retour sont-ils gratuits pour une commande de 300 MAD ?", "gold_source": "politique_retours_fr.md", "gold_phrase": "35 MAD"}
+{"id": "q04", "question": "En combien de temps suis-je remboursé après avoir renvoyé un produit ?", "gold_source": "politique_retours_fr.md", "gold_phrase": "7 jours ouvrés"}
+{"id": "q05", "question": "Comment se fait le remboursement d'une commande payée en espèces à la livraison ?", "gold_source": "politique_retours_fr.md", "gold_phrase": "RIB"}
+{"id": "q06", "question": "Quelle est la durée de la garantie sur un produit défectueux ?", "gold_source": "politique_retours_fr.md", "gold_phrase": "12 mois"}
+{"id": "q07", "question": "À quelle adresse envoyer la photo d'un produit abîmé ?", "gold_source": "politique_retours_fr.md", "gold_phrase": "sav@atlas-logistique.example"}
+{"id": "q08", "question": "Combien de jours de congé payé par an ?", "gold_source": "conges_rh_fr.md", "gold_phrase": "18 jours"}
+{"id": "q09", "question": "Combien de temps à l'avance faut-il poser ses congés ?", "gold_source": "conges_rh_fr.md", "gold_phrase": "15 jours"}
+{"id": "q10", "question": "Jusqu'à quand peut-on reporter les congés non pris ?", "gold_source": "conges_rh_fr.md", "gold_phrase": "31 mars"}
+{"id": "q11", "question": "Combien de jours de télétravail par semaine sont autorisés ?", "gold_source": "conges_rh_fr.md", "gold_phrase": "2 jours"}
+{"id": "q12", "question": "Les livreurs peuvent-ils télétravailler ?", "gold_source": "conges_rh_fr.md", "gold_phrase": "ne sont pas éligibles"}
+{"id": "q13", "question": "Les frais internet sont-ils remboursés en télétravail ?", "gold_source": "conges_rh_fr.md", "gold_phrase": "ne sont pas remboursés"}
+{"id": "q14", "question": "Dans quel délai envoyer le certificat médical ?", "gold_source": "conges_rh_fr.md", "gold_phrase": "48 heures"}
+{"id": "q15", "question": "Quelles villes ont la livraison express ?", "gold_source": "livraison_fr.md", "gold_phrase": "Casablanca, Rabat, Fès"}
+{"id": "q16", "question": "Jusqu'à quelle heure commander pour être livré en 24 heures ?", "gold_source": "livraison_fr.md", "gold_phrase": "13 h"}
+{"id": "q17", "question": "Combien coûte la livraison standard ?", "gold_source": "livraison_fr.md", "gold_phrase": "30 MAD"}
+{"id": "q18", "question": "À partir de quel montant la livraison est-elle offerte ?", "gold_source": "livraison_fr.md", "gold_phrase": "300 MAD"}
+{"id": "q19", "question": "Quel est le montant maximum pour payer à la livraison ?", "gold_source": "livraison_fr.md", "gold_phrase": "5 000 MAD"}
+{"id": "q20", "question": "Que se passe-t-il si le livreur ne me trouve pas deux fois ?", "gold_source": "livraison_fr.md", "gold_phrase": "deux tentatives"}
+{"id": "q21", "question": "How long must a password be?", "gold_source": "it_security_policy_en.md", "gold_phrase": "12 characters"}
+{"id": "q22", "question": "How often do passwords expire?", "gold_source": "it_security_policy_en.md", "gold_phrase": "90 days"}
+{"id": "q23", "question": "Which systems require multi-factor authentication?", "gold_source": "it_security_policy_en.md", "gold_phrase": "email, the ERP and the VPN"}
+{"id": "q24", "question": "Can I plug my own USB stick into my work laptop?", "gold_source": "it_security_policy_en.md", "gold_phrase": "USB storage"}
+{"id": "q25", "question": "Who do I contact about a phishing email and how quickly?", "gold_source": "it_security_policy_en.md", "gold_phrase": "within 1 hour"}
+{"id": "q26", "question": "How long are warehouse camera recordings kept?", "gold_source": "it_security_policy_en.md", "gold_phrase": "30 days"}
+{"id": "q27", "question": "What time should I arrive on my first day?", "gold_source": "onboarding_guide_en.md", "gold_phrase": "9:00"}
+{"id": "q28", "question": "How long is the induction programme?", "gold_source": "onboarding_guide_en.md", "gold_phrase": "3-day"}
+{"id": "q29", "question": "What is the probation period for warehouse staff?", "gold_source": "onboarding_guide_en.md", "gold_phrase": "1 month for warehouse staff"}
+{"id": "q30", "question": "What is the daily meal allowance on business trips?", "gold_source": "onboarding_guide_en.md", "gold_phrase": "150 MAD"}
+{"id": "q31", "question": "How long does the buddy programme last?", "gold_source": "onboarding_guide_en.md", "gold_phrase": "6 weeks"}
+{"id": "q32", "question": "Do warehouse employees need extra training?", "gold_source": "onboarding_guide_en.md", "gold_phrase": "forklift"}
+{"id": "u01", "question": "Quel est le salaire d'un préparateur de commandes ?", "gold_source": null, "gold_phrase": null}
+{"id": "u02", "question": "Livrez-vous en Algérie ?", "gold_source": null, "gold_phrase": null}
+{"id": "u03", "question": "Quelle est la politique concernant les animaux au bureau ?", "gold_source": null, "gold_phrase": null}
+{"id": "u04", "question": "What is the company's annual revenue?", "gold_source": null, "gold_phrase": null}
+{"id": "u05", "question": "Who is the CEO of Atlas Logistique?", "gold_source": null, "gold_phrase": null}
+{"id": "u06", "question": "Is there a gym membership benefit?", "gold_source": null, "gold_phrase": null}
+{"id": "u07", "question": "Quel est le numéro de téléphone du service client ?", "gold_source": null, "gold_phrase": null}
+{"id": "u08", "question": "Can I bring my own laptop for remote work?", "gold_source": null, "gold_phrase": null}
