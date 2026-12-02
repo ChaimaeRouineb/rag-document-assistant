@@ -23,7 +23,7 @@ cd rag-document-assistant
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements-dev.txt
 
-pytest                                                   # 32 tests
+pytest                                                   # 32 tests (also run by GitHub Actions)
 uvicorn docqa.api:app --app-dir src --port 8000          # start the API
 ```
 
@@ -150,11 +150,15 @@ tests/             unit tests + end-to-end HTTP tests against a real uvicorn ser
 - Held-out test set and LLM-as-judge scoring of faithfulness.
 - Persistent index (pgvector) and OCR for scanned PDFs.
 
-## What I built
+## About this project
 
-Everything in this repository was designed, written and tested by me: ingestion, chunking, the three retrievers, the refusal logic, the evaluation methodology and data set, the API and the tests. The sample documents describe a fictional company and contain no real data.
+Built as a portfolio project with AI-assisted development (Claude as a pair programmer). The sample
+documents describe a fictional company and contain no real data.
 
-It is a compact, reproducible version of ideas from my Master's project, a French-language RAG assistant over a university website (2,676 pages, FAISS + BGE reranker + Mistral-7B, evaluated at 4.20/5 relevance and 4.00/5 faithfulness with an LLM judge).
+It is a compact, reproducible version of ideas from my Master's project, a French-language RAG
+assistant over a university website, now reconstructed in
+[university-rag-assistant](https://github.com/ChaimaeRouineb/university-rag-assistant), where the
+original project's historical results are documented separately from new measurements.
 
 **Chaimae Rouineb** — Junior ML Engineer / Data Scientist, Fès, Morocco · [LinkedIn](https://linkedin.com/in/chaimae-rouineb) · [GitHub](https://github.com/ChaimaeRouineb)
 
